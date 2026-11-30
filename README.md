@@ -8,7 +8,7 @@
 Ingénieur R&D en alternance chez AluK · **disponible en CDI dès septembre 2027**
 
 🌐 **Portfolio : [jasser-bougatef.github.io](https://jasser-bougatef.github.io/)**
-💼 [LinkedIn](https://www.linkedin.com/in/bougatef-jasser-724228361/) · 📍 Clermont-Ferrand, France
+💼 [LinkedIn](https://www.linkedin.com/in/bougatef-jasser) · 📍 Clermont-Ferrand, France
 
 </td>
 <td width="170" align="center">
